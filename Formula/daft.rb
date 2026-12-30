@@ -1,25 +1,25 @@
 class Daft < Formula
   desc "A comprehensive Git extensions toolkit that enhances developer workflows, starting with powerful worktree management"
   homepage "https://github.com/avihut/daft"
-  version "1.28.4"
+  version "1.28.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/avihut/daft/releases/download/v1.28.4/daft-aarch64-apple-darwin.tar.xz"
-      sha256 "e2c79a588a2e09949fe4b890cec6ca25fc6c5f4dbeac3331d5e955c4ab94bd8c"
+      url "https://github.com/avihut/daft/releases/download/v1.28.5/daft-aarch64-apple-darwin.tar.xz"
+      sha256 "8af4ff7785e856f7a2734852b51462e3c1b54bec4500ef9074d28690af0bf681"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/avihut/daft/releases/download/v1.28.4/daft-x86_64-apple-darwin.tar.xz"
-      sha256 "2b0389214cbde447d48317ae1cc2086aa9bf66691d249e84216ca8be62730eb2"
+      url "https://github.com/avihut/daft/releases/download/v1.28.5/daft-x86_64-apple-darwin.tar.xz"
+      sha256 "0d563c643a1a6fbbed921922f4e4e3792de29e8ce0d178d428334b47fd553f25"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/avihut/daft/releases/download/v1.28.4/daft-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b1789219832752a5e71c9a75cf5cb517d7e56f39885e2025990fbc84ea0c4420"
+      url "https://github.com/avihut/daft/releases/download/v1.28.5/daft-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c014357256b3e658a91225f685212327b2d855794d24dcf2868c94556749f749"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/avihut/daft/releases/download/v1.28.4/daft-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "7a375b07de699937939842b046b6d12ff93206e430d09c47fc9ef783f254db54"
+      url "https://github.com/avihut/daft/releases/download/v1.28.5/daft-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3ba65adda9f087fef13a6f27ef7fd8742e54aaf7c81e2fa219ee984dea8de8c0"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
